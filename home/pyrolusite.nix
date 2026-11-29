@@ -8,7 +8,7 @@
 
     ./features/helix
 
-    ./features/desktop/hyprland
+    # ./features/desktop/hyprland
     ./features/desktop/mango
 
     ./features/games
