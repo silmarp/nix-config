@@ -22,5 +22,6 @@
     nerd-fonts.jetbrains-mono
 
     discord-canary
+    discord
   ];
 }
