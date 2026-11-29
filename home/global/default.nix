@@ -26,9 +26,9 @@
   stylix = {
     enable = true;
     base16Scheme = "${pkgs.base16-schemes}/share/themes/gruvbox-dark-hard.yaml";
-    targets = {
-      hyprland.enable = false;
-    };
+
+    # Overlays enabled breaks home-manager config, useGlobalPkgs
+    overlays.enable = false;
   };
 
   # Let Home Manager install and manage itself.

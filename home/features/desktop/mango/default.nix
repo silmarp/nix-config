@@ -19,6 +19,11 @@ in{
   imports = [
     inputs.mangowm.hmModules.mango
     inputs.mangowm.legacyPackages.x86_64-linux
+
+    ../common
+    ../common/hyprpaper.nix
+    ../common/waylandWM/default.nix
+
   ];
 
   xdg.portal = {
@@ -110,15 +115,15 @@ in{
       ];
 
       xkb_rules_layout="br";
-      devicerule = [
-        "name:squalius-cephalus-silakka54:kb_layout:br"
+      device_rule = [
+        "name:squalius-cephalus-silakka54,kb_layout:br"
       ];
 
-      borderpx = 4;
-      gappih   = 5;
-      gappiv   = 5;
-      gappoh   = 5;
-      gappov   = 5;
+      border_px = 4;
+      gap_inner_horizontal	= 5;
+      gap_inner_vertical	  = 5;
+      gap_outer_horizontal	= 5;
+      gap_outer_vertical    = 5;
     };
 
     autostart_sh = ''

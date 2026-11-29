@@ -12,7 +12,7 @@ let
 
   src = fetchurl {
     url = "https://salinha.live/baixar/linux";
-    hash = "sha256-YpOv+JjErvOo7Jw5chQ7OSXD6kQ6SLsu9eot6cUGBM4=";
+    hash = "sha256-wcc3mxzZyPun+6zfrn7LyzSe82BqjFf1dLnrbDxI5as=";
     name = "${pname}-${version}.AppImage";
   };
 

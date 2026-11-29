@@ -5,7 +5,7 @@
     ./browser/firefox.nix
     ./browser/qutebrowser.nix
 
-    ./gtk.nix
+    # ./gtk.nix
     ./alacritty.nix
     ./kitty.nix
     ./mpv.nix
