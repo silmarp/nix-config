@@ -3,8 +3,14 @@
 {
   imports = [
     inputs.stylix.homeModules.stylix
+    inputs.sops-nix.homeManagerModules.sops
   ]
   ++ (builtins.attrValues outputs.homeManagerModules);
+
+  #sops.age.keyFile = "/home/silmar/.config/sops/age/keys.txt";
+  sops.age.sshKeyPaths = [
+    "/etc/ssh/ssh_host_ed25519_key"
+  ];
 
   home = { 
     username = "silmar";

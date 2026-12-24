@@ -5,12 +5,6 @@
     ./zk.nix
     ./rbw.nix
     ./syncthing.nix
+    ./taskwarrior.nix
   ];
-  home.packages = [
-    pkgs.taskwarrior3
-  ];
-  home.shellAliases = {
-    t = "task";
-    tt = "task +today";
-  };
 }
